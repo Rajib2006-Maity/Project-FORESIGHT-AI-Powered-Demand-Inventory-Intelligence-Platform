@@ -1,0 +1,8 @@
+# Minimal dependencies to RUN the Streamlit app (app/main.py).
+# For the full notebook/modeling pipeline, use requirements.txt instead.
+streamlit>=1.38
+pandas>=2.0
+numpy>=1.26
+plotly>=5.20
+scikit-learn>=1.4
+reportlab>=4.0
